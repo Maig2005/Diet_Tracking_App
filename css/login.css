@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.login-box {
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 0px 20px #4a90e2, 0px 0px 20px #7b1fa2;
+    width: 350px;
+    animation: glowEffect 2s infinite alternate;
+}
+
+@keyframes glowEffect {
+    from {
+        box-shadow: 0px 0px 20px #4a90e2, 0px 0px 20px #7b1fa2;
+    }
+    to {
+        box-shadow: 0px 0px 30px #1976d2, 0px 0px 30px #512da8;
+    }
+}
+
+.login-box h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    background: linear-gradient(to right, #7b1fa2, #2196f3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: #333;
+    color: white;
+}
+
+.password-group {
+    position: relative;
+}
+
+.password-group input {
+    width: calc(100% - 40px);
+    display: inline-block;
+}
+
+.password-group .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: white;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to right, #7b1fa2, #2196f3);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: linear-gradient(to right, #512da8, #1976d2);
+}

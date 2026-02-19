@@ -1,0 +1,117 @@
+/* Apply a blurred purple background */
+body {
+    background: linear-gradient(135deg, rgba(80, 0, 120, 0.8), rgba(130, 0, 180, 0.8));
+    backdrop-filter: blur(10px);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style the navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(50, 0, 90, 0.9);
+    padding: 15px 20px;
+    border-bottom: 2px solid #fff;
+}
+
+nav h2 {
+    color: #fff;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Container styling */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Style the table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Style buttons */
+button, .reset-btn, .delete-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button {
+    background: #ff00ff;
+    color: white;
+}
+
+button:hover {
+    background: #cc00cc;
+}
+
+.reset-btn {
+    background: #ff4444;
+    color: white;
+    text-decoration: none;
+}
+
+.reset-btn:hover {
+    background: #cc0000;
+}
+
+.delete-btn {
+    background: #ff3333;
+    color: white;
+    text-decoration: none;
+}
+
+.delete-btn:hover {
+    background: #cc0000;
+}

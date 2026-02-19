@@ -1,0 +1,24 @@
+<?php
+include 'includes/db_connect.php';
+session_start();
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $user_id = $_SESSION['user_id'];
+    $food_name = $_POST['food_name'];
+    $calories = $_POST['calories'];
+
+    $sql = "INSERT INTO meals (user_id, food_name, calories) VALUES ('$user_id', '$food_name', '$calories')";
+    if ($conn->query($sql) === TRUE) {
+        header("Location: dashboard.php");
+        exit();
+    } else {
+        echo "Error: " . $conn->error;
+    }
+}
+?>
+
+<form method="POST">
+    <input type="text" name="food_name" placeholder="Food Name" required>
+    <input type="number" name="calories" placeholder="Calories" required>
+    <button type="submit">Log Meal</button>
+</form>

@@ -1,0 +1,111 @@
+/* General body styling with dark background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f0c29, #302b63, #24243e); /* Dark gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Centered container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* Styled box with a glowing border */
+.box {
+    background: rgba(255, 255, 255, 0.1); /* Transparent white for better glow effect */
+    padding: 30px;
+    border-radius: 15px;
+    width: 380px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid transparent;
+    backdrop-filter: blur(10px);
+    animation: glow 1.5s infinite alternate;
+}
+
+/* Glowing box effect */
+@keyframes glow {
+    from {
+        box-shadow: 0 0 20px #7a5fff, 0 0 30px #5f95ff;
+        border-color: #7a5fff;
+    }
+    to {
+        box-shadow: 0 0 25px #5f95ff, 0 0 35px #7a5fff;
+        border-color: #5f95ff;
+    }
+}
+
+/* Header styling - Solid color for readability */
+h1 {
+    font-size: 30px; /* Increased font size */
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #f8f8ff; /* Very light white-blue for contrast */
+    text-shadow: 0 0 10px #5f95ff, 0 0 20px #7a5fff; /* Soft glow effect */
+    margin-bottom: 10px;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 16px;
+    color: #ddd; /* Lighter text for dark background */
+    margin-bottom: 20px;
+}
+
+/* Buttons styling */
+.btn {
+    display: block;
+    width: 80%;
+    background: #d4a5ff; /* Light Purple */
+    color: #fff; /* White font for better contrast */
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 18px; /* Increased font size for visibility */
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(212, 165, 255, 0.8);
+}
+
+/* Hover effect - Highlight the button */
+.btn:hover {
+    background: #b983ff; /* Slightly darker purple */
+    box-shadow: 0 0 15px rgba(185, 131, 255, 1), 0 0 25px rgba(185, 131, 255, 0.8);
+}
+
+/* Specific button colors */
+.btn-login {
+    background: #5f95ff; /* Bright Blue */
+    color: white;
+    box-shadow: 0 0 10px rgba(95, 149, 255, 0.8);
+}
+
+.btn-login:hover {
+    background: #4876e6; /* Slightly darker blue */
+    box-shadow: 0 0 15px rgba(72, 118, 230, 1), 0 0 25px rgba(72, 118, 230, 0.8);
+}
+
+.btn-register {
+    background: #a55fff; /* Bright Purple */
+    color: white;
+    box-shadow: 0 0 10px rgba(165, 95, 255, 0.8);
+}
+
+.btn-register:hover {
+    background: #8a4bd8; /* Slightly darker purple */
+    box-shadow: 0 0 15px rgba(138, 75, 216, 1), 0 0 25px rgba(138, 75, 216, 0.8);
+}
